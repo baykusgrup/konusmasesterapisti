@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#eef4f9"/>
+  <rect x="150" y="90" width="500" height="280" rx="14" fill="#a9743f"/>
+  <rect x="170" y="110" width="460" height="240" rx="8" fill="#3d4a42"/>
+  <text x="400" y="200" font-family="Georgia, serif" font-size="40" fill="#f4efe6" text-anchor="middle">Okul Çağı</text>
+  <text x="400" y="255" font-family="Georgia, serif" font-size="40" fill="#f4efe6" text-anchor="middle">Çocukları ve</text>
+  <text x="400" y="315" font-family="Georgia, serif" font-size="44" fill="#f2c98f" text-anchor="middle">Kekemelik</text>
+  <circle cx="120" cy="430" r="9" fill="#c0504d"/>
+  <circle cx="150" cy="430" r="9" fill="#5b8fb9"/>
+  <circle cx="180" cy="430" r="9" fill="#a9d3a1"/>
+  <path d="M640 440 l24 -60 24 60 Z" fill="#9ec9e8"/>
+  <text x="400" y="478" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#5f7a8c" text-anchor="middle">konusmasesterapisti.com</text>
+</svg>

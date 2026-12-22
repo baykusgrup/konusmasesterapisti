@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f3ede3"/>
+  <rect x="90" y="60" width="620" height="330" rx="14" fill="#a9743f"/>
+  <rect x="110" y="80" width="580" height="290" rx="8" fill="#3d4a42"/>
+  <text x="400" y="200" font-family="Georgia, serif" font-size="42" fill="#f4efe6" text-anchor="middle">Öğretmenlere</text>
+  <text x="400" y="260" font-family="Georgia, serif" font-size="42" fill="#f4efe6" text-anchor="middle">Öneriler</text>
+  <text x="400" y="330" font-family="Georgia, serif" font-size="52" fill="#9ec9e8" text-anchor="middle">— 2 —</text>
+  <rect x="330" y="392" width="140" height="14" rx="7" fill="#8a5a2e"/>
+  <circle cx="150" cy="440" r="10" fill="#e5b8c9"/>
+  <circle cx="180" cy="440" r="10" fill="#a9d3a1"/>
+  <circle cx="210" cy="440" r="10" fill="#9ec9e8"/>
+</svg>

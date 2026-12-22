@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f7f4ee"/>
+  <g fill="none" stroke="#b7a58c" stroke-width="3" stroke-dasharray="10 8">
+    <line x1="400" y1="40" x2="400" y2="460"/>
+    <line x1="60" y1="250" x2="740" y2="250"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="30" fill="#3c3c3c" text-anchor="middle">
+    <text x="230" y="120">İyi Bir Gelişim</text>
+    <text x="230" y="160">Değerlendirmesi</text>
+    <text x="230" y="205">&amp; Doğru Tanı</text>
+    <text x="575" y="140">Doğru Anlamlı</text>
+    <text x="575" y="185">Hedefler</text>
+    <text x="230" y="330">Küçük Adımlar</text>
+    <text x="230" y="375">İlkesi</text>
+    <text x="575" y="330">Uygun</text>
+    <text x="575" y="375">Pekiştireç Sistemi</text>
+  </g>
+  <text x="400" y="478" font-family="Georgia, serif" font-size="22" fill="#8a7a5f" text-anchor="middle">Başarılı Bir Konuşma Terapisi</text>
+</svg>
